@@ -46,3 +46,4 @@ the second batch release includes:
 coaches i want to do eventually:
 - Train of Tomorrow observation lounge dome
 - ATSF Pleasure Dome
+- 3/4 Dome
