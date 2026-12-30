@@ -42,6 +42,7 @@ the second batch release includes:
 - Dome, diner (85ft) (UP)
 - Dome, lounge (85ft) (UP)
 - Flat end observation car (85ft)
+- Budd Slumbercoach (85ft)
 
 coaches i want to do eventually:
 - Train of Tomorrow observation lounge dome
